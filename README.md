@@ -14,7 +14,7 @@ Je suis en formation Concepteur développeur d’applications (CDA) chez Experne
 
 **Bases de données**
 
-![SQL](https://img.shields.io/badge/SQL-175680?style=flat) ![SQL Server](https://img.shields.io/badge/SQL%20SERVER-9C3029?style=flat) ![Oracle PL/SQL](https://img.shields.io/badge/ORACLE%20PL%2FSQL-A32D25?style=flat) ![Doctrine](https://img.shields.io/badge/DOCTRINE-914400?style=flat)
+![SQL](https://img.shields.io/badge/SQL-175680?style=flat) ![SQL Server](https://img.shields.io/badge/SQL%20SERVER-9C3029?style=flat) ![Oracle PL/SQL](https://img.shields.io/badge/ORACLE%20PL%2FSQL-A32D25?style=flat) ![Doctrine ORM](https://img.shields.io/badge/DOCTRINE%20ORM-914400?style=flat)
 
 **Conception, tests et déploiement**
 
