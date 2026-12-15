@@ -28,17 +28,17 @@ Je suis en formation Concepteur développeur d’applications (CDA) chez Experne
 
 **Bases de données**
 
-![MySQL](https://img.shields.io/badge/MYSQL-275778?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-355984?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-275778?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Maquettage, versionnage et conteneurs**
+**Maquettage et gestion de versions**
 
-![Figma](https://img.shields.io/badge/FIGMA-963C57?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/GIT-A63626?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-202429?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GITLAB-8F361D?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/DOCKER-176299?style=for-the-badge&logo=docker&logoColor=white)
+![Figma](https://img.shields.io/badge/FIGMA-963C57?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/GIT-A63626?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GITHUB-202429?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GITLAB-8F361D?style=for-the-badge&logo=gitlab&logoColor=white)
 
-**En entreprise**
+## En entreprise
 
-![WinDev](https://img.shields.io/badge/WINDEV-1C5278?style=for-the-badge) ![HFSQL](https://img.shields.io/badge/HFSQL-296351?style=for-the-badge)
+J’utilise WinDev, HFSQL, PostgreSQL et Docker dans mon travail en entreprise.
 
-J’utilise WinDev et HFSQL dans mon travail en entreprise.
+![WinDev](https://img.shields.io/badge/WINDEV-1C5278?style=for-the-badge) ![HFSQL](https://img.shields.io/badge/HFSQL-296351?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-355984?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/DOCKER-176299?style=for-the-badge&logo=docker&logoColor=white)
 
 ## Projets
 
